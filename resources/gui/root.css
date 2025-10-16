@@ -1,0 +1,150 @@
+.root{
+	-fx-background-color: #1e1e1e;
+}
+
+.outline {
+	-fx-border-color: linear-gradient(to top right, #262626, #4b4b4b 40%, #4b4b4b 60%, #262626);	
+	-fx-border-radius: 20;
+	-fx-background-radius: 20;
+}
+
+.sidebar{
+	-fx-background-color: #292929;
+}
+
+.message-input-textfield{
+	-fx-background-color: #f0f0f011;
+	-fx-background-radius: 20;
+	-fx-text-fill: #777777;
+	-fx-padding: 6 10 6 10;
+	-fx-font-size: 14px;
+}
+
+.circular-button{
+	-fx-background-color: #f0f0f011;
+	-fx-background-radius: 20;
+	-fx-text-fill: #AAAAAA;
+	-fx-padding: 0 10 2 10;
+	-fx-font-size: 22px;
+}
+
+.scroll-pane{
+	-fx-background-color: transparent;
+	-fx-border-color: transparent;
+	-fx-background: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-padding: 10 0 10 0;
+	-fx-pref-width: 8px;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: derive(#888, -20%);
+    -fx-background-radius: 20;
+    -fx-background-insets: 2;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-opacity: 0;
+    -fx-padding: 0;
+}
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-opacity: 0;
+}
+
+.message-container{
+	-fx-background-color: transparent;	
+	-fx-background: transparent;
+}
+
+.sender-bubble {
+    -fx-background-color: #0991fd;
+    -fx-background-radius: 20 20 5 20;
+    -fx-text-fill: #fbfbfb;
+}
+
+.receiver-bubble {
+    -fx-background-color: #3b3b3d;
+    -fx-background-radius: 20 20 20 5;
+    -fx-text-fill: #fbfbfb;
+}
+
+.scroll-pane > .viewport {
+    -fx-padding: 0 0 0 0;
+    -fx-background-color: transparent;
+}
+
+/* Message box styling */
+
+/* For the dialog background */
+.custom-alert, .custom-input-dialog {
+    -fx-background-color: #1e1e1e;
+}
+
+/* Text input field */
+.custom-input-dialog .text-field {
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #888888;
+    -fx-border-color: #555555;
+    -fx-border-width: 1px;
+    -fx-padding: 4 6 4 6;
+	
+	-fx-border-color: linear-gradient(to top right, #262626, #4b4b4b 40%, #4b4b4b 60%, #262626);	
+	-fx-border-radius: 20;
+	-fx-background-radius: 20;
+	-fx-text-fill: #AAAAAA;
+
+	-fx-background-color: #f0f0f011;
+}
+
+/* Header section (icon + header text) */
+.custom-input-dialog .header-panel {
+    -fx-background-color: #88888811; /* or dark color */
+    -fx-padding: 12 12 6 12;
+}
+
+/* Header text */
+.custom-input-dialog .header-panel .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+}
+	
+/* Prompt label */
+.custom-input-dialog .content .label {
+    -fx-text-fill: #cccccc;
+}
+
+/* Content area (prompt + input) */
+.custom-input-dialog .content {
+    -fx-background-color: transparent;
+    -fx-padding: 6 12 12 12;
+}
+
+/* Dialog header text */
+.custom-alert .header-panel, .custom-input-dialog .header-panel {
+    -fx-font-size: 16px;
+    -fx-text-fill: #ffffff;
+}
+
+/* Content text */
+.custom-alert .content, .custom-input-dialog .content {
+    -fx-font-size: 14px;
+    -fx-text-fill: #cccccc;
+}
+
+/* Buttons */
+.custom-alert .button, .custom-input-dialog .button {
+	-fx-border-color: linear-gradient(to top right, #262626, #4b4b4b 40%, #4b4b4b 60%, #262626);	
+	-fx-border-radius: 20;
+	-fx-background-radius: 20;
+	-fx-text-fill: #AAAAAA;
+
+	-fx-background-color: #f0f0f011;
+}
+.custom-alert .button:hover, .custom-input-dialog .button:hover {
+	-fx-border-color: linear-gradient(to top right, #464646, #8b8b8b 40%, #8b8b8b 60%, #464646);	
+}
