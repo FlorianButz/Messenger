@@ -27,6 +27,8 @@ import server.messages.ConnectMessage;
 import server.messages.DisconnectMessage;
 import server.messages.ServerMsg;
 import server.messages.TextMessage;
+import util.Tuple;
+import util.Utils;
 import client.ChatClient;
 import client.ClientCallback;
 
@@ -342,29 +344,32 @@ public class Messenger extends Application {
         tl.play();
     }
 
-    private Node createSenderBubble(String message) {
-        Label bubble = new Label(message);
-        bubble.getStyleClass().add("sender-bubble");
-        bubble.setWrapText(true);
-        bubble.setMaxWidth(300); // prevent super-wide messages
-        bubble.setPadding(new Insets(8, 12, 8, 12));
+    private Tuple<Label, HBox> createBubble(String message, String styleClass) {
+    	Label bubble = new Label(message);
+    	bubble.setWrapText(true);
+    	bubble.setMaxWidth(300); // prevent super-wide messages
+    	bubble.setPadding(new Insets(8, 12, 8, 12));
 
-        HBox container = new HBox(bubble);
-        container.setAlignment(Pos.CENTER_RIGHT);
-        container.setPadding(new Insets(5, 10, 5, 10));
-        return container;
+    	// Check if the message is below 4 chars and only contains Emojis
+    	if(message.length() <= 3 && Utils.areAllEmojis(message))
+    		bubble.getStyleClass().add("emoji-bubble");
+    	else
+    		bubble.getStyleClass().add(styleClass);
+    	
+    	HBox container = new HBox(bubble);
+    	container.setPadding(new Insets(5, 10, 5, 10));
+    	return new Tuple<Label, HBox>(bubble, container);
+    }
+    
+    private Node createSenderBubble(String message) {
+    	var bubble = createBubble(message, "sender-bubble");
+    	bubble.y.setAlignment(Pos.CENTER_RIGHT);
+        return bubble.y;
     }
 
     private Node createReceiverBubble(String message) {
-        Label bubble = new Label(message);
-        bubble.getStyleClass().add("receiver-bubble");
-        bubble.setWrapText(true);
-        bubble.setMaxWidth(300);
-        bubble.setPadding(new Insets(8, 12, 8, 12));
-
-        HBox container = new HBox(bubble);
-        container.setAlignment(Pos.CENTER_LEFT);
-        container.setPadding(new Insets(5, 10, 5, 10));
-        return container;
+    	var bubble = createBubble(message, "receiver-bubble");
+    	bubble.y.setAlignment(Pos.CENTER_RIGHT);
+        return bubble.y;
     }
 }

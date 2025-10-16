@@ -61,6 +61,12 @@
 	-fx-background: transparent;
 }
 
+.emoji-bubble {
+	-fx-background-color: transparent;
+	-fx-padding: 0 0 0 0;
+	-fx-font-size: 50pt;
+}
+
 .sender-bubble {
     -fx-background-color: #0991fd;
     -fx-background-radius: 20 20 5 20;
