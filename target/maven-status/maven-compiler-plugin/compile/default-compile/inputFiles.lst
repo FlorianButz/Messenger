@@ -1,0 +1,13 @@
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/client/ChatClient.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/client/ClientCallback.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/gui/Easings.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/gui/Messenger.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/server/ChatServer.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/server/ClientHandler.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/server/Serializer.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/server/messages/ConnectMessage.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/server/messages/DisconnectMessage.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/server/messages/ServerMsg.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/server/messages/TextMessage.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/util/Tuple.java
+/Users/florianbutz/Documents/Java-Workspace/Messenger/src/main/java/util/Utils.java
